@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio - Balkissa O CISSE</title>
+  <!-- Font Awesome pour icônes -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER / NAVBAR -->
+  <header>
+    <h1>Balkissa O CISSE</h1>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#skill">Compétences</a></li>
+        <li><a href="#projects">Projets</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <!-- Burger Menu -->
+      <div class="burger">
+        <div></div>
+        <div></div>
+        <div></div>
+      </div>
+    </nav>
+  </header>
+  
+  
+
+  <!-- HERO / ACCUEIL -->
+  <section id="accueil">
+    <div class="accueil-container">
+      
+      <!-- PHOTO -->
+      <div class="accueil-photo">
+        <img src="images/bocphoto.jpg" alt="Photo de Balkissa" class="photo-profil">
+      </div>
+  
+      <!-- PRÉSENTATION + LIENS -->
+      <div class="accueil-texte">
+        <h2>Bonjour, je suis Balkissa Oumar CISSE</h2>
+        <p>
+          Développeuse Full Stack passionnée par l’éthique et tout ce qui concerne la digitalisation.
+          J’aime créer des solutions digitales innovantes qui respectent l’utilisateur et l’environnement numérique.
+        </p>
+  
+        <!-- LIENS RÉSEAUX SOCIAUX -->
+        <div class="social-links">
+          <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
+          <a href="#" target="_blank"><i class="fab fa-github"></i></a>
+          <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+          <a href="#" target="_blank"><i class="fab fa-facebook"></i></a>
+        </div>
+  
+        <!-- LIEN CV -->
+        <div class="cv-link">
+          <a href="documents/BalkissaCV.pdf" download>Télécharger mon CV</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- COMPETENCES -->
+  <section id="skill">
+    <h2>Mes Compétences</h2>
+
+    <!-- FRONT-END -->
+    <h3 class="skill-category" onclick="clickEffect(this)">Front-End</h3>
+    <div class="skills-container">
+      <div class="skill-card">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML Logo" class="skill-logo">
+        <h4>HTML5</h4>
+        <p>Structuration sémantique et création de pages web modernes.</p>
+        <button onclick="showMore('html')">En savoir plus</button>
+      </div>
+      <div class="skill-card">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS Logo" class="skill-logo">
+        <h4>CSS3</h4>
+        <p>Stylisation avancée, responsive design et animations.</p>
+        <button onclick="showMore('css')">En savoir plus</button>
+      </div>
+      <div class="skill-card">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JS Logo" class="skill-logo">
+        <h4>JavaScript</h4>
+        <p>Interaction dynamique, animations et logique des applications web.</p>
+        <button onclick="showMore('js')">En savoir plus</button>
+      </div>
+      <div class="skill-card">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React Logo" class="skill-logo">
+        <h4>React</h4>
+        <p>Framework front-end basé sur les composants pour des interfaces dynamiques.</p>
+        <button onclick="showMore('react')">En savoir plus</button>
+      </div>
+    </div>
+
+    <!-- BACK-END -->
+    <h3 class="skill-category">Back-End & Bases de données</h3>
+    <div class="skills-container">
+      <div class="skill-card">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python Logo" class="skill-logo">
+        <h4>Python</h4>
+        <p>Langage polyvalent pour back-end, scripting et automation.</p>
+        <button onclick="showMore('python')">En savoir plus</button>
+      </div>
+      <div class="skill-card">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" alt="Django Logo" class="skill-logo">
+        <h4>Django</h4>
+        <p>Framework back-end pour applications web sécurisées et robustes.</p>
+        <button onclick="showMore('django')">En savoir plus</button>
+      </div>
+      <div class="skill-card">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP Logo" class="skill-logo">
+        <h4>PHP</h4>
+        <p>Langage back-end dynamique, intégration aux bases de données.</p>
+        <button onclick="showMore('php')">En savoir plus</button>
+      </div>
+      <div class="skill-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/1828/1828911.png" alt="API Logo" class="skill-logo">
+        <h4>API</h4>
+        <p>Conception et intégration d’API REST et GraphQL pour applications modernes.</p>
+        <button onclick="showMore('api')">En savoir plus</button>
+      </div>
+      <div class="skill-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/180/180796.png" alt="Database Logo" class="skill-logo">
+        <h4>Bases de données</h4>
+        <p>Conception et gestion de bases de données relationnelles et NoSQL.</p>
+        <button onclick="showMore('db')">En savoir plus</button>
+      </div>
+    </div>
+
+    <!-- FRAMEWORK -->
+    <h3 class="skill-category">Frameworks</h3>
+    <div class="skills-container">
+      <div class="skill-card">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" alt="Flutter Logo" class="skill-logo">
+        <h4>Flutter</h4>
+        <p>Framework moderne pour créer des applications mobiles multiplateformes.</p>
+        <button onclick="showMore('flutter')">En savoir plus</button>
+      </div>
+    </div>
+    <!-- DESIGN & OUTILS -->
+    <h3 class="skill-category">Design & Outils</h3>
+    <div class="skills-container">
+      <div class="skill-card">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma Logo" class="skill-logo">
+        <h4>Figma</h4>
+        <p>Prototypage UX/UI collaboratif et design moderne.</p>
+        <button onclick="showMore('figma')">En savoir plus</button>
+      </div>
+      <div class="skill-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/1006/1006363.png" alt="Design Logo" class="skill-logo">
+        <h4>Design Responsable</h4>
+        <p>UI/UX design ergonomique, accessible et responsable.</p>
+        <button onclick="showMore('design')">En savoir plus</button>
+      </div>
+    </div>
+
+    <!-- RESEAU & MAINTENANCE -->
+    <h3 class="skill-category">Réseau & Maintenance</h3>
+    <div class="skills-container">
+      <div class="skill-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/679/679720.png" alt="Maintenance Logo" class="skill-logo">
+        <h4>Maintenance Informatique</h4>
+        <p>Optimisation et réparation des systèmes informatiques.</p>
+        <button onclick="showMore('maintenance')">En savoir plus</button>
+      </div>
+      <div class="skill-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/1046/1046857.png" alt="Network Logo" class="skill-logo">
+        <h4>Réseau Informatique</h4>
+        <p>Configuration et maintenance des réseaux locaux et internet.</p>
+        <button onclick="showMore('network')">En savoir plus</button>
+      </div>
+    </div>
+  </section>
+
+<!-- SECTION PROJETS -->
+<section id="projects" class="projects-section">
+  <h2 class="section-title">Mes Projets</h2>
+  <p class="section-intro">
+    Voici une sélection de mes réalisations les plus marquantes, développées avec
+    <strong>HTML</strong>, <strong>CSS</strong> et <strong>JavaScript</strong>,
+    reflétant ma passion pour la technologie, la citoyenneté et le développement durable.
+  </p>
+  <div class="projects-container">
+    <!-- PROJET 1 : Faso Di -->
+    <div class="project-card">
+      <img src="images\LogoFasod.jpeg" alt="Logo Faso Di" class="project-logo" />
+      <h3>Faso-Digi-ART </h3>
+      <p>
+        <strong>Faso Di</strong> est une plateforme digitale de promotion des produits locaux Africains,
+        développée pour connecter les producteurs aux consommateurs à travers une interface fluide,
+        moderne et inclusive.
+      </p>
+      <div class="project-links">
+        <a href="https://balkissadev.github.io/Faso-Digi-ART/" target="_blank" class="btn-demo">
+          <i class="fas fa-globe"></i> Voir le site
+        </a>
+      </div>
+    </div>
+
+    <!-- PROJET 2 : Agritech Connect -->
+    <div class="project-card">
+      <img src="images/agritech-logo.png" alt="Logo Agritech Connect" class="project-logo" />
+      <h3>Agritech Connect</h3>
+      <p>
+        <strong>Agritech Connect</strong> est une solution numérique qui met en relation
+        les producteurs agricoles et les acheteurs au Mali.
+        Le projet vise à digitaliser la chaîne d’approvisionnement agricole et renforcer
+        l’autonomie des agriculteurs à travers des outils simples et accessibles.
+      </p>
+      <div class="project-links">
+        <a href="https://agritechconnect.vercel.app" target="_blank" class="btn-demo">
+          <i class="fas fa-globe"></i> Voir le site
+        </a>
+      </div>
+    </div>
+
+    <!-- PROJET 3 : École de la Citoyenneté -->
+    <div class="project-card">
+      <img src="images\logoECI.png" alt="Logo École de la Citoyenneté" class="project-logo" />
+      <h3>École de la Citoyenneté</h3>
+      <p>
+        <strong>École de la Citoyenneté</strong> est une plateforme éducative pour promouvoir la citoyenneté active,
+        l’éducation civique et l’engagement communautaire des jeunes maliens.
+        Développée avec une interface responsive et des animations dynamiques.
+      </p>
+      <div class="project-links">
+        <a href="https://ecolecitoyennete.vercel.app" target="_blank" class="btn-demo">
+          <i class="fas fa-globe"></i> Voir le site
+        </a>
+      </div>
+    </div>
+
+    <!-- PROJET 4 : Portfolio Personnel -->
+    <div class="project-card">
+      <img src="images/portfolio-logo.png" alt="Logo Portfolio" class="project-logo" />
+      <h3>Portfolio Personnel</h3>
+      <p>
+        Mon <strong>Portfolio</strong> personnel, vitrine de mes compétences techniques et de ma créativité.
+        Il reflète mon parcours de développeuse full stack, mon goût pour le design web et mon engagement
+        pour un numérique accessible et éthique.
+      </p>
+      <div class="project-links">
+        <a href="https://balkissa-portfolio.vercel.app" target="_blank" class="btn-demo">
+          <i class="fas fa-globe"></i> Voir le site
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2>Contactez-moi</h2>
+    <p>Restons connectés ! N’hésitez pas à m’écrire pour toute question, projet ou collaboration.</p>
+    <div class="contact-container">
+      <!-- Infos directes -->
+      <div class="contact-info">
+        <a href="mailto:votremail@example.com"><i class="fas fa-envelope"></i> Email</a>
+        <a href="https://www.linkedin.com/in/votreprofil" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+        <a href="https://github.com/votreprofil" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+      </div>
+      <!-- Formulaire de contact -->
+      <div class="contact-form">
+        <form action="#" method="post">
+          <input type="text" name="name" placeholder="Votre nom" required>
+          <input type="email" name="email" placeholder="Votre email" required>
+          <textarea name="message" rows="5" placeholder="Votre message" required></textarea>
+          <button type="submit">Envoyer</button>
+        </form>
+      </div>
+    </div>
+  </section>
+  
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 Balkissa O CISSE. Tous droits réservés.</p>
+    <div class="footer-socials">
+      <a href="https://www.linkedin.com/feed/"><i class="fab fa-linkedin"></i></a>
+      <a href="https://www.facebook.com/balkissa.cisse.779?_rdc=1&_rdr#"><i class="fab fa-facebook"></i></a>
+      <a href="https://github.com/votreprofil" target="_blank"><i class="fab fa-github"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+      <a href="#"><i class="fab fa-youtube"></i></a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
