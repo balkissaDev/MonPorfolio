@@ -11,171 +11,197 @@
 <body>
 
   <!-- HEADER / NAVBAR -->
-  <header>
-    <h1>Balkissa O CISSE</h1>
-    <nav>
-      <ul class="nav-links">
-        <li><a href="#accueil">Accueil</a></li>
-        <li><a href="#skill">Compétences</a></li>
-        <li><a href="#projects">Projets</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-      <!-- Burger Menu -->
-      <div class="burger">
-        <div></div>
-        <div></div>
-        <div></div>
-      </div>
-    </nav>
-  </header>
-  
-  
+ 
+  <!-- HEADER -->
+<header id="header">
+  <h1>Balkissa</h1>
+  <nav>
+    <ul>
+      <li><a href="#accueil">Accueil</a></li>
+      <li><a href="#skill">Compétences</a></li>
+      <li><a href="#projets">Projets</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+     <!-- Burger Menu -->
+     <div class="burger">
+      <div></div>
+      <div></div>
+      <div></div>
+    </div>
+  </nav>
+</header>
 
-  <!-- HERO / ACCUEIL -->
-  <section id="accueil">
-    <div class="accueil-container">
-      
-      <!-- PHOTO -->
-      <div class="accueil-photo">
+<!-- HERO / ACCUEIL -->
+<section id="accueil">
+  <div class="accueil-container">
+
+    <!-- PHOTO AVEC HALO -->
+    <div class="accueil-photo">
+      <div class="photo-glow">
         <img src="images/bocphoto.jpg" alt="Photo de Balkissa" class="photo-profil">
       </div>
-  
-      <!-- PRÉSENTATION + LIENS -->
-      <div class="accueil-texte">
-        <h2>Bonjour, je suis Balkissa Oumar CISSE</h2>
-        <p>
-          Développeuse Full Stack passionnée par l’éthique et tout ce qui concerne la digitalisation.
-          J’aime créer des solutions digitales innovantes qui respectent l’utilisateur et l’environnement numérique.
-        </p>
-  
-        <!-- LIENS RÉSEAUX SOCIAUX -->
-        <div class="social-links">
-          <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
-          <a href="#" target="_blank"><i class="fab fa-github"></i></a>
-          <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
-          <a href="#" target="_blank"><i class="fab fa-facebook"></i></a>
+    </div>
+
+    <!-- TEXTE + ANIMATIONS -->
+    <div class="accueil-texte">
+      <h2 class="fade-in">Bonjour, je suis <span>Balkissa Oumar CISSE</span></h2>
+
+      <p class="fade-in delay-1">
+        Développeuse Full Stack passionnée par l’éthique et la digitalisation.
+        Je conçois des solutions modernes, responsables et centrées sur l’utilisateur.
+      </p>
+
+      <!-- Réseaux -->
+      <div class="social-links fade-in delay-2">
+        <a href="https://www.linkedin.com/feed/" target="_blank"><i class="fab fa-linkedin"></i></a>
+        <a href="https://github.com/balkissaDev" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+        <a href="https://www.facebook.com/balkissa.cisse.779" target="_blank"><i class="fab fa-facebook"></i></a>
+      </div>
+
+      <!-- CV -->
+      <div class="cv-link fade-in delay-3">
+        <a href="https://balkissadev.github.io/Projet2/" target="_blank">Voir mon CV</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPETENCES -->
+<section id="skill">
+  <h2>Mes Compétences</h2>
+
+  <!-- FRONT-END -->
+  <h3 class="skill-category">Front-End</h3>
+  <div class="skills-container">
+
+    <div class="skill-circle">
+      <div class="outer">
+        <div class="inner">
+          <div id="htmlPercent" class="percent">0%</div>
         </div>
-  
-        <!-- LIEN CV -->
-        <div class="cv-link">
-          <a href="documents/BalkissaCV.pdf" download>Télécharger mon CV</a>
+      </div>
+      <h4>HTML5</h4>
+      <p>Structuration sémantique et création de pages web modernes.</p>
+    </div>
+
+    <div class="skill-circle">
+      <div class="outer">
+        <div class="inner">
+          <div id="cssPercent" class="percent">0%</div>
         </div>
       </div>
-    </div>
-  </section>
-  
-  <!-- COMPETENCES -->
-  <section id="skill">
-    <h2>Mes Compétences</h2>
-
-    <!-- FRONT-END -->
-    <h3 class="skill-category" onclick="clickEffect(this)">Front-End</h3>
-    <div class="skills-container">
-      <div class="skill-card">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML Logo" class="skill-logo">
-        <h4>HTML5</h4>
-        <p>Structuration sémantique et création de pages web modernes.</p>
-        <button onclick="showMore('html')">En savoir plus</button>
-      </div>
-      <div class="skill-card">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS Logo" class="skill-logo">
-        <h4>CSS3</h4>
-        <p>Stylisation avancée, responsive design et animations.</p>
-        <button onclick="showMore('css')">En savoir plus</button>
-      </div>
-      <div class="skill-card">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JS Logo" class="skill-logo">
-        <h4>JavaScript</h4>
-        <p>Interaction dynamique, animations et logique des applications web.</p>
-        <button onclick="showMore('js')">En savoir plus</button>
-      </div>
-      <div class="skill-card">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React Logo" class="skill-logo">
-        <h4>React</h4>
-        <p>Framework front-end basé sur les composants pour des interfaces dynamiques.</p>
-        <button onclick="showMore('react')">En savoir plus</button>
-      </div>
+      <h4>CSS3</h4>
+      <p>Stylisation avancée, responsive design et animations.</p>
     </div>
 
-    <!-- BACK-END -->
-    <h3 class="skill-category">Back-End & Bases de données</h3>
-    <div class="skills-container">
-      <div class="skill-card">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python Logo" class="skill-logo">
-        <h4>Python</h4>
-        <p>Langage polyvalent pour back-end, scripting et automation.</p>
-        <button onclick="showMore('python')">En savoir plus</button>
+    <div class="skill-circle">
+      <div class="outer">
+        <div class="inner">
+          <div id="jsPercent" class="percent">0%</div>
+        </div>
       </div>
-      <div class="skill-card">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" alt="Django Logo" class="skill-logo">
-        <h4>Django</h4>
-        <p>Framework back-end pour applications web sécurisées et robustes.</p>
-        <button onclick="showMore('django')">En savoir plus</button>
-      </div>
-      <div class="skill-card">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP Logo" class="skill-logo">
-        <h4>PHP</h4>
-        <p>Langage back-end dynamique, intégration aux bases de données.</p>
-        <button onclick="showMore('php')">En savoir plus</button>
-      </div>
-      <div class="skill-card">
-        <img src="https://cdn-icons-png.flaticon.com/512/1828/1828911.png" alt="API Logo" class="skill-logo">
-        <h4>API</h4>
-        <p>Conception et intégration d’API REST et GraphQL pour applications modernes.</p>
-        <button onclick="showMore('api')">En savoir plus</button>
-      </div>
-      <div class="skill-card">
-        <img src="https://cdn-icons-png.flaticon.com/512/180/180796.png" alt="Database Logo" class="skill-logo">
-        <h4>Bases de données</h4>
-        <p>Conception et gestion de bases de données relationnelles et NoSQL.</p>
-        <button onclick="showMore('db')">En savoir plus</button>
-      </div>
+      <h4>JavaScript</h4>
+      <p>Interaction dynamique, animations et logique d’application.</p>
     </div>
 
-    <!-- FRAMEWORK -->
-    <h3 class="skill-category">Frameworks</h3>
-    <div class="skills-container">
-      <div class="skill-card">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" alt="Flutter Logo" class="skill-logo">
-        <h4>Flutter</h4>
-        <p>Framework moderne pour créer des applications mobiles multiplateformes.</p>
-        <button onclick="showMore('flutter')">En savoir plus</button>
+    <div class="skill-circle">
+      <div class="outer">
+        <div class="inner">
+          <div id="reactPercent" class="percent">0%</div>
+        </div>
       </div>
-    </div>
-    <!-- DESIGN & OUTILS -->
-    <h3 class="skill-category">Design & Outils</h3>
-    <div class="skills-container">
-      <div class="skill-card">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma Logo" class="skill-logo">
-        <h4>Figma</h4>
-        <p>Prototypage UX/UI collaboratif et design moderne.</p>
-        <button onclick="showMore('figma')">En savoir plus</button>
-      </div>
-      <div class="skill-card">
-        <img src="https://cdn-icons-png.flaticon.com/512/1006/1006363.png" alt="Design Logo" class="skill-logo">
-        <h4>Design Responsable</h4>
-        <p>UI/UX design ergonomique, accessible et responsable.</p>
-        <button onclick="showMore('design')">En savoir plus</button>
-      </div>
+      <h4>React</h4>
+      <p>Interfaces dynamiques basées sur les composants.</p>
     </div>
 
-    <!-- RESEAU & MAINTENANCE -->
-    <h3 class="skill-category">Réseau & Maintenance</h3>
-    <div class="skills-container">
-      <div class="skill-card">
-        <img src="https://cdn-icons-png.flaticon.com/512/679/679720.png" alt="Maintenance Logo" class="skill-logo">
-        <h4>Maintenance Informatique</h4>
-        <p>Optimisation et réparation des systèmes informatiques.</p>
-        <button onclick="showMore('maintenance')">En savoir plus</button>
-      </div>
-      <div class="skill-card">
-        <img src="https://cdn-icons-png.flaticon.com/512/1046/1046857.png" alt="Network Logo" class="skill-logo">
-        <h4>Réseau Informatique</h4>
-        <p>Configuration et maintenance des réseaux locaux et internet.</p>
-        <button onclick="showMore('network')">En savoir plus</button>
-      </div>
-    </div>
-  </section>
+  </div>
+  <!-- BACK-END -->
+<h3 class="skill-category">Back-End & Bases de données</h3>
+<div class="skills-container">
+
+  <div class="skill-circle">
+    <div class="outer"><div class="inner"><div id="pythonPercent" class="percent">0%</div></div></div>
+    <h4>Python</h4>
+    <p>Langage polyvalent pour back-end, scripting et automation.</p>
+  </div>
+
+  <div class="skill-circle">
+    <div class="outer"><div class="inner"><div id="djangoPercent" class="percent">0%</div></div></div>
+    <h4>Django</h4>
+    <p>Framework back-end pour applications web sécurisées et robustes.</p>
+  </div>
+
+  <div class="skill-circle">
+    <div class="outer"><div class="inner"><div id="phpPercent" class="percent">0%</div></div></div>
+    <h4>PHP</h4>
+    <p>Langage back-end dynamique et intégration aux bases de données.</p>
+  </div>
+
+  <div class="skill-circle">
+    <div class="outer"><div class="inner"><div id="apiPercent" class="percent">0%</div></div></div>
+    <h4>API</h4>
+    <p>Conception et intégration d’API REST & GraphQL.</p>
+  </div>
+
+  <div class="skill-circle">
+    <div class="outer"><div class="inner"><div id="dbPercent" class="percent">0%</div></div></div>
+    <h4>Bases de données</h4>
+    <p>Gestion SQL & NoSQL, optimisation et conception.</p>
+  </div>
+
+</div>
+
+<!-- FRAMEWORKS -->
+<h3 class="skill-category">Frameworks</h3>
+<div class="skills-container">
+
+  <div class="skill-circle">
+    <div class="outer"><div class="inner"><div id="flutterPercent" class="percent">0%</div></div></div>
+    <h4>Flutter</h4>
+    <p>Apps mobiles performantes multiplateformes.</p>
+  </div>
+
+</div>
+
+<!-- DESIGN & OUTILS -->
+<h3 class="skill-category">Design & Outils</h3>
+<div class="skills-container">
+
+  <div class="skill-circle">
+    <div class="outer"><div class="inner"><div id="figmaPercent" class="percent">0%</div></div></div>
+    <h4>Figma</h4>
+    <p>Prototypage UX/UI collaboratif.</p>
+  </div>
+
+  <div class="skill-circle">
+    <div class="outer"><div class="inner"><div id="designPercent" class="percent">0%</div></div></div>
+    <h4>Design Responsable</h4>
+    <p>Interfaces modernes, accessibles et durables.</p>
+  </div>
+
+</div>
+
+
+<!-- RÉSEAU & MAINTENANCE -->
+<h3 class="skill-category">Réseau & Maintenance</h3>
+<div class="skills-container">
+
+  <div class="skill-circle">
+    <div class="outer"><div class="inner"><div id="maintenancePercent" class="percent">0%</div></div></div>
+    <h4>Maintenance Informatique</h4>
+    <p>Optimisation et réparation de systèmes informatiques.</p>
+  </div>
+
+  <div class="skill-circle">
+    <div class="outer"><div class="inner"><div id="networkPercent" class="percent">0%</div></div></div>
+    <h4>Réseau Informatique</h4>
+    <p>Configuration et gestion des réseaux locaux.</p>
+  </div>
+
+</div>
+
+</section>
 
 <!-- SECTION PROJETS -->
 <section id="projects" class="projects-section">
@@ -261,7 +287,7 @@
       <!-- Infos directes -->
       <div class="contact-info">
         <a href="mailto:votremail@example.com"><i class="fas fa-envelope"></i> Email</a>
-        <a href="https://www.linkedin.com/in/votreprofil" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+        <a href="https://www.linkedin.com/feed/" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
         <a href="https://github.com/votreprofil" target="_blank"><i class="fab fa-github"></i> GitHub</a>
       </div>
       <!-- Formulaire de contact -->
@@ -275,7 +301,6 @@
       </div>
     </div>
   </section>
-  
 
   <!-- FOOTER -->
   <footer>
